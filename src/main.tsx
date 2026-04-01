@@ -1,6 +1,6 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import './index.css'
+/* Tailwind via CDN - no PostCSS issues */
 import App from './App.tsx'
 import { FinanceProvider } from './contexts/FinanceContext.tsx'
 

@@ -1,4 +1,4 @@
-import React, { useMemo } from 'react';
+import { useMemo } from 'react';
 import { useFinance } from './contexts/FinanceContext';
 import {
   Chart as ChartJS,
@@ -95,7 +95,7 @@ function App() {
             <div className="glass p-1 rounded-2xl backdrop-blur-md border border-white/20 shadow-2xl">
               <select 
                 value={role} 
-                onChange={(e) => setRole(e.target.value as Role)}
+onChange={(e) => setRole(e.target.value as 'viewer' | 'admin')}
                 className="btn-primary text-lg pl-10 pr-12 py-4 bg-none appearance-none cursor-pointer"
               >
                 <option value="viewer">👁️ Viewer Mode</option>
@@ -178,7 +178,7 @@ function App() {
                           labels: {
                             padding: 40,
                             usePointStyle: true,
-                            font: { size: 14, weight: '600' }
+font: { size: 14, weight: 'bold' }
                           }
                         },
                         tooltip: {
@@ -224,7 +224,7 @@ function App() {
                     responsive: true,
                     plugins: {
                       legend: {
-                        labels: { font: { size: 16, weight: '600' } }
+labels: { font: { size: 16, weight: 'bold' } }
                       },
                       tooltip: {
                         backgroundColor: 'rgba(15, 23, 42, 0.9)',
